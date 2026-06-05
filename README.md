@@ -1,6 +1,6 @@
 # Hi, I'm Bharath 👋
 
-Software Engineer at Amazon, building backend distributed systems and large-scale messaging infrastructure. Day-to-day spans system design, AWS-native services, on-call operations, and cross-team execution.
+Software Engineer II at Amazon, building backend distributed systems and large-scale messaging infrastructure. Day-to-day spans system design, AWS-native services, on-call operations, and cross-team execution.
 
 🔧 Backend and distributed systems engineering across Java, AWS, and modern cloud infrastructure. React/TypeScript on the frontend.
 
